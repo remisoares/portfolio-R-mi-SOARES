@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Rémi SOARES</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+	   font-size: 1.8rem;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 150px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 1.7rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 120px 3%;
+    }
+
+    h2 {
+      margin-bottom: 50px;
+      color: #1e3c72;
+      font-size: 3.8rem;
+      text-align: center;
+    }
+
+    /* Présentation */
+   
+   .presentation-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.presentation-text {
+  flex: 2;                  /* texte prend plus de place */
+  text-align: left;
+  font-size: 1.4rem;
+  line-height: 2;
+}
+
+/* PHOTO DE PROFIL AU CENTRE */
+.presentation-photo {
+  flex: 1;
+  display: flex;
+  justify-content: center;   /* centrer horizontalement */
+}
+
+.img-profil {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;       /* cercle parfait */
+  object-fit: cover;
+  border: 3px solid #2a5298;
+}
+
+/* LOGOS À DROITE, EN COLONNE */
+.presentation-logos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;   /* empilés verticalement */
+  align-items: flex-start;  /* alignement à gauche de cette colonne */
+  gap: 20px;
+}
+
+/* Taille des logos */
+.logo-club {
+  width: 150px;
+  height: auto;
+}
+
+.logo-enise {
+  width: 150px;
+  height: auto;
+}
+
+    /* Soft skills */
+    .skills {
+    display: flex;
+    gap: 60px;
+    width: 100%;
+}
+
+.skill {
+    flex: 1;        /* chaque case prend toute la largeur disponible */
+    min-width: 45%; /* évite qu'elles soient trop petites */
+}
+
+    .softskills-text {
+       font-size: 1.4rem;  /* augmenter par rapport à 1.2 ou 1.3 */
+       line-height: 2;     /* pour la lisibilité */
+}
+.softskills h2 {
+  font-size: 3.2 rem;  /* plus grand que le titre de base */
+  margin-bottom: 30px; /* espace sous le titre */
+  color: #1e3c72;      /* couleur harmonisée */
+}
+
+    .skill {
+      background: white;
+      padding: 30px;
+      width: 450px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    /* Cartes */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 60px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      color: #2a5298;
+      margin-bottom: 10px;
+    }
+
+    /* Bandeau contact */
+    footer {
+      background: #1e3c72;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 10px 0;
+    }
+
+    footer a {
+      color: #ffd369;
+      text-decoration: none;
+      font-weight: bold;
+    }
+	
+	.projet-pro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Centrer le texte des diplômes */
+.cards .card {
+  text-align: center;
+}
+
+/* Centrer le texte des expériences professionnelles */
+.cards .card p,
+.cards .card h3 {
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  justify-content: center; /* centrer les 3 images */
+  align-items: center;
+  gap: 40px;               /* espace entre les images */
+  margin-top: 30px;
+}
+
+.images img {
+  width: 50px;    /* réduit la largeur */
+  height: 50px;   /* réduit la hauteur */
+  object-fit: cover;
+  border-radius: 15px;     
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+/* Taille des logos */
+.logo-club {
+  width: 300px;
+  height: auto;
+}
+
+.logo-enise {
+  width: 300px; /* plus petit */
+  height: auto;
+}
+
+/* Barre de séparation sous les photos et logos */
+.separator-bar {
+  width: 100%;                /* toute la largeur de la section */
+  height: 4px;                /* épaisseur de la barre */
+  background-color: #2a5298;  /* couleur bleu ENISE */
+  margin-top: 150px;           /* espace au-dessus de la barre */
+  border-radius: 2px;         /* coins légèrement arrondis */
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header>
+    <h1>Rémi SOARES</h1>
+    <p>Etudiant en Bachelor Génie Civil et Environnement </p>
+  </header>
+
+  <!-- Présentation -->
+  <section class="presentation">
+    <h2>Présentation</h2>
+	
+	<div class="presentation-content">
+    
+    <!-- Texte à gauche -->
+    <div class="presentation-text">
+      <p>
+         Je m’appelle Rémi SOARES, je suis actuellement en Bachelor Génie Civil et Environnement à l’école Centrale 
+	  Lyon dans le campus de l’ENISE et je souhaite m’orienter vers le métier de conducteur de travaux dans le 
+	  domaine du bâtiment ou du génie civil Je pratique du basketball à Andrézieux Basketball Loire Sud au niveau 
+	  National 3. Cette pratique du basket-ball à haut niveau m’a permis de développer des qualités importantes telles 
+	  que l’esprit d’équipe et la curiosité. J’aime apprendre, observer et comprendre afin de progresser, aussi bien
+	  dans le sport que dans mes projets scolaires et professionnels. À travers ce portfolio, je souhaite présenter 
+	  mon parcours et ma motivation pour évoluer vers un métier de terrain, basé sur l’organisation, la responsabilité et le travail collectif.
+      </p>
+    </div>
+
+    <!-- Photos à droite -->
+	<div class="presentation-photo">
+    <img src="images/profil.png" alt="Ma photo de profil" class="img-profil">
+
+  </div>
+  <!-- LOGOS EN DESSOUS DU TEXTE -->
+  <div class="presentation-logos">
+    <img src="images/club.png" alt="Logo du club" class="logo-club">
+    <img src="images/enise.png" alt="Logo ENISE" class="logo-enise">
+  </div>
+  
+  </section>
+
+  <!-- Soft skills -->
+  <section>
+    <h2>Soft Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Esprit d'équipe</h3>
+        <p>Grâce à la pratique du basketball à haut niveau (national 3), j’ai développé un fort esprit d’équipe,
+		compétence essentielle pour le métier de conducteur de travaux ou chef de chantier. La réussite collective
+		repose sur une coopération efficace, la compréhension des rôles de chacun et la capacité à placer chaque 
+		personne là où elle est la plus performante. Comme sur un chantier, il est important de s’appuyer sur les 
+		compétences individuelles afin d’optimiser le travail du groupe et d’atteindre les objectifs fixés en termes 
+		de qualité, de délais et d’organisation.</p>
+      </div>
+      <div class="skill">
+        <h3>Curiosité</h3>
+        <p>La pratique du basket m’a aussi permis de développer une forte curiosité, notamment à travers la volonté 
+		de progresser en permanence. Habitué à m’intéresser aux techniques de jeu, aux stratégies collectives et aux 
+		conseils des entraîneurs, j’ai appris à observer, analyser et comprendre mes erreurs afin de m’améliorer. Cette 
+		curiosité se transpose naturellement au métier de conducteur de travaux, où il est essentiel de s’intéresser aux
+		méthodes de travail, aux techniques de construction et aux retours des équipes de terrain. Elle me pousse à poser
+		des questions, à apprendre continuellement et à rester ouvert aux remarques constructives, afin de m’adapter aux
+		différentes situations rencontrées sur un chantier et d’assurer le bon déroulement des projets.</p>
+      </div>
+    </div>
+  </section>
+  
+<div class="separator-bar"></div>
+
+
+  <!-- Projet professionnel -->
+  <section>
+    <h2>Projet professionnel</h2>
+    <div class="card projet-pro">
+      <p>
+        Mon projet professionnel est de faire conducteur de travaux, chef de chantier dans le domaine du bâtiment ou dans
+		le génie civil. Je veux faire ce métier car j’ai toujours été fasciné par la construction de bâtiment et dans ce 
+		métier on gère et suit un chantier du début à la fin ce qui m’intéresse fortement. Aussi le faite de pouvoir gérer,
+		d’être au cœur de l’action, d’avoir les responsabilités d’un chantier me plait beaucoup dans ce métier. De plus 
+		c’est un métier évolutif et valorisant, vu que voit directement le résultat de son travail à travers les constructions
+      </p>
+    </div>
+  </section>
+<div class="separator-bar"></div>
+  <!-- Expériences professionnelles -->
+  <section>
+    <h2>Expériences professionnelles</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Saint-Etienne Métropole</h3>
+        <p>Ripeur</p>
+        <p>Pendant l’été de 2025, j’ai travaillé en tant que Ripeur/Agent de collecte à Saint-Étienne Métropole pendant tout 
+		le mois de juillet. Le métier de ripeur consiste à assurer la collecte des déchets en collaboration avec une équipe, 
+		selon des tournées et des horaires précis. Il nécessite une bonne organisation, une coordination efficace entre les 
+		membres de l’équipe et le respect strict des consignes de sécurité. Pendant cette expérience j’ai pu découvrir les 
+		conditions de travail d’un ripeur : de se réveiller tôt et de la difficulté même j’ai travaillé pendant l’été et que 
+		c’est plus dur l’hiver. J’ai aussi pu prendre conscience que le métier de ripeur joue un rôle essentiel dans le bon 
+		fonctionnement du service public et contribue à la propreté et à l’hygiène des espaces urbains</p>
+      </div>
+      <div class="card">
+        <h3>Joints Fournel et Garnier</h3>
+        <p>Opérateur de production</p>
+        <p>Pendant l’été de 2023, j’ai travaillé en tant qu’Opérateur de production Chez joint Fournel et Garnier pendant
+		5 semaines entre juin et juillet. Pendant cette expérience j’ai eu la tâche d’enlever l’ébavurage avec des joints 
+		que l’usine crée avec des machines spécifiques. J’ai juste pu faire cela car j’étais mineur donc je ne pouvais pas
+		travailler avec toutes les machines. Ce premier travail m’a permis de découvrir le monde professionnel. J’ai appris 
+		à m’adapter à un environnement nouveau, à être autonome et à prendre des responsabilités, même modestes. Cette expérience
+		m’a donné un premier aperçu de ce qu’est le travail.</p>
+      </div>
+    </div>
+  </section>
+<div class="separator-bar"></div>
+  <!-- Diplômes -->
+  <section>
+    <h2>Diplômes</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Brevet des collèges</h3>
+        <p class="diplome-annee">2018 - 2022</p>
+        <p class="diplome-etablissement">Collège Louis Grüner - ROCHE-LA-MOLIÈRE</p>
+        <p class="diplome-desc">Diplôme du brevet des collèges - Mention très bien</p>
+      </div>
+      <div class="card">
+        <h3>Baccalauréat Technologique2</h3>
+        <p class="diplome-annee">2022 - 2025</p>
+        <p class="diplome-etablissement">Baccalauréat Technologique Lycée Étienne Mimard - Saint-Étienne</p>
+        <p class="diplome-desc">STI2D - Option Architecture et Construction Diplôme du Baccalauréat Technologique - Mention bien</p>
+      </div>
+      <div class="card">
+        <h3>Bachelor Génie Civil et environnement</h3>
+       <p class="diplome-annee">2025</p>
+        <p class="diplome-etablissement">École Centrale Lyon - Campus ENISE</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer>
+    <h2>Contact</h2>
+    <p>Email : <a href="mailto:remi.soares@enise.fr">remi.soares@enise.fr</a></p>
+    <p>Téléphone : 07 67 08 91 49</p>
+    <p>LinkedIn : <a href="https://www.linkedin.com/in/r%C3%A9mi-soares-450392382/" target="_blank">Mon profil LinkedIn</a></p>
+    <p><a href="CV Rémi SOARES.pdf" target="_blank">Mon CV</a></p>
+	<p>Brochure : <a href="https://www.ec-lyon.fr/sites/default/files/content/brochures/pdf/2025-10/bachelor_mti_2025.pdf" target="_blank" class="brochure-link">
+       Bachelor génie Civil et Environnement
+    </a></p>
+  </footer>
+
+</body>
+</html>
